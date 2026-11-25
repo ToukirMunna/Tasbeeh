@@ -7,14 +7,12 @@
 
 ### 2. Context Updates
 - `ARCHITECTURE.md`: Update ONLY on structural changes (new packages, schemas, tech stack, or DI changes).
-- `LOGS.md`: Update on EVERY implemented change or fix (never on pure Q&A/discussion). Prepend below the separator using standard schema:
-  `### [YYYY-MM-DD HH:MM AM/PM] - Title`
-  `* **Files Modified**: <comma-separated file list>`
-  `* **Changes Made**: <bulleted list of changes>`
-  `* **Rationale & Impact**: <short rationale>`
+- `LOGS.md`: **DO NOT read `LOGS.md`** at the start of a conversation or before updating it. On EVERY implemented change or fix (never on pure Q&A/discussion), prepend a **strictly 2-line** entry at the top of `LOGS.md` (below `# Project Logs`) without reading the rest of the file:
+  `[YYYY-MM-DD HH:MM AM/PM]`
+  `<Summary of changes in a few sentences.>`
 
 ### 3. Git & GitHub Protocol
-- NEVER commit/push automatically. Run git only when explicitly ordered (e.g. "commit", "push").
+- Automatic Commits & Pushes: Automatically git add, git commit, and git push every single time after completing an implemented change or fix (after updating LOGS.md so it is included in the commit).
 - Author: `Toukir Munna <toukirahmhedmunna@gmail.com>`, default branch: `main`.
 
 ### 4. Architecture & Line Ceilings
